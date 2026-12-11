@@ -1,0 +1,8 @@
+{
+  "iterations": 1463,
+  "learning_rate": 0.09312502562701118,
+  "depth": 9,
+  "l2_leaf_reg": 4.206187116613188,
+  "task_type": "GPU",
+  "devices": "0"
+}
